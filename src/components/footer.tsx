@@ -12,7 +12,17 @@ export function Footer() {
     <>
       <footer className="mt-auto border-t border-[#1F2937]/80 bg-[#0B0F17]">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-4 py-6 text-xs text-[#9CA3AF] sm:flex-row sm:px-6">
-          <p>© BitQuiz — Aprender pode ser divertido.</p>
+          <div className="flex items-center gap-2">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/icon.svg"
+              alt=""
+              width={20}
+              height={20}
+              className="h-5 w-5 rounded-md object-contain"
+            />
+            <p>© BitQuiz — Aprender pode ser divertido.</p>
+          </div>
 
           <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-5">
             <Link

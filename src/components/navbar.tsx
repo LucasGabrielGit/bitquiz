@@ -98,9 +98,14 @@ export function Navbar() {
             href="/"
             className="group flex items-center gap-2.5 focus-visible:outline-none"
           >
-            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#D9F99D] font-mono text-sm font-black tracking-tighter text-[#0B0F17] shadow-[0_0_20px_rgba(217,249,157,0.2)] transition-transform duration-200 group-hover:scale-105">
-              &lt;B&gt;
-            </span>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/icon.svg"
+              alt="BitQuiz"
+              width={36}
+              height={36}
+              className="h-9 w-9 rounded-xl object-contain transition-transform duration-200 group-hover:scale-105"
+            />
             <span className="text-lg font-extrabold tracking-tight">
               <span className="text-[#F9FAFB]">Bit</span>
               <span className="text-[#D9F99D]">Quiz</span>

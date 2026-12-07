@@ -5,6 +5,11 @@ export const metadata: Metadata = {
   title: "BitQuiz — Simulados de Entrevista Técnica & Pegadinhas Dev",
   description:
     "Plataforma colaborativa de Dev para Dev com desafios cronometrados de 15s em CSS, SQL, JavaScript/TypeScript e Git. Sem login para jogar.",
+  icons: {
+    icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
+    shortcut: "/icon.svg",
+    apple: "/icon.svg",
+  },
 };
 
 export default function RootLayout({
