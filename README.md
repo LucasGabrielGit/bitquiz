@@ -1,4 +1,7 @@
-# `&lt;B&gt;` BitQuiz
+<h1>
+  <img src="./public/icon.svg" alt="BitQuiz" width="56" align="absmiddle" />
+  &nbsp;BitQuiz
+</h1>
 
 > **Aprenda um bit de cada vez.**  
 > Plataforma web colaborativa *"de Dev para Dev"* focada em **Simulados de Entrevista Técnica e Desafios Rápidos de Programação** (15 segundos por questão), com zero fricção na entrada e 100% gratuita.
